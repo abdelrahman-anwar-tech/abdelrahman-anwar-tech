@@ -1,14 +1,8 @@
-<h1 align="center">Hi 👋, I'm Abdelrahman A. Khalafallah</h1>
+<h1 align="center">Hi 👋, I'm Abdelrahman </h1>
 <h3 align="center">Computer Engineering Student at Cairo University</h3>
 
 <p align="center">
   <em>Bridging the gap between silicon and software. I build everything from pipelined processors in VHDL to custom OS schedulers in C and C++ in addition to web applications.</em>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdelrahman-anwar-265232204" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
 </p>
 
 ---
