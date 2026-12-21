@@ -40,7 +40,7 @@
 | **[Custom OS Scheduler](https://github.com/KarimMohamed010/os-scheduler)** | `C`, `Linux` | Multi-level feedback queue scheduling simulator utilizing IPCs and synchronization with memory management. |
 | **[HeadMouse Assistive Tech](https://github.com/KarimMohamed010/gyro-mouse)** | `C++` | Hands-free cursor control using sensor fusion from gyroscopes/accelerometers for accessibility. |
 | **[Therapy Center Resource Simulator](https://github.com/abdelrahman-anwar-tech/TherapyCenter)** | `C++`, `OOP`, `STL` | Room and equipment allocation engine using Priority Queues and different data structures. |
-| **[ChatFlow real-time messaging]([https://github.com/abdelrahman-anwar-tech/chatApp])** | `React`, `Node.js`, `WebSockets` | A chat interface that broadcasts messages and updates online status in real time. |
+| **[ChatFlow real-time messaging](https://github.com/abdelrahman-anwar-tech/chatApp)** | `React`, `Node.js`, `WebSockets` | A chat interface that broadcasts messages and updates online status in real time. |
 | **[Culinary Platform iWannaEat](https://github.com/Abdallah-Tarek-prog/iWannaEat)** | `SQL`, `REST APIs` | Full-stack web application with normalized DB schemas for user dietary tracking and profiles. |
 
 ---
